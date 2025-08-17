@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TechFlix Professional Digital Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+     <div class="container">
+        <header class="header">
+            <div class="logo">
+                <i class="fas fa-code logo-icon"></i>
+                <a href="./index.html" style="color:  var(--secondary); text-decoration: none;">TechFlix</a>
+            </div>
+            <div class="nav-services">
+                <div class="verified-badge">
+                    <i class="fas fa-check-circle check-icon"></i>
+                    Google Certified Partner
+                </div>
+                <a href="tel:03182715442" class="cta-button">
+                    <i class="fas fa-phone-alt"></i> Get Consultation
+                </a>
+            </div>
+        </header>
+
+        <section class="contact-hero">
+            <h1>Get in <span>Touch</span></h1>
+            <p>Have questions about our services or ready to start your next project? Reach out to our team—we're here to help you succeed in the digital world.</p>
+        </section>
+
+        <div class="contact-content">
+            <div class="contact-form">
+                <h2 class="form-title">Send Us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number (optional)</label>
+                        <input type="tel" id="phone" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Interested In</label>
+                        <select id="service" class="form-control">
+                            <option value="">Select a service</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Mobile Apps">Mobile Applications</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                            <option value="E-commerce">E-commerce Solutions</option>
+                            <option value="Digital Marketing">Digital Marketing</option>
+                            <option value="SEO">SEO Optimization</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3><i class="fas fa-envelope"></i> Email Us</h3>
+                    <div class="info-item">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <div class="info-item-content">
+                            <h4>General Inquiries</h4>
+                            <a href="mailto:codifyx100@gmail.com">codifyx100@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-headset"></i>
+                        <div class="info-item-content">
+                            <h4>Support</h4>
+                            <a href="mailto:support@techflix.com">support@techflix.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3><i class="fas fa-phone-alt"></i> Call Us</h3>
+                    <div class="info-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div class="info-item-content">
+                            <h4>Phone</h4>
+                            <a href="tel:03182715442">0318 2715442</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div class="info-item-content">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/923182715442" target="_blank">+92 318 2715442</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3><i class="fas fa-share-alt"></i> Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-section">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.207256469881!2d67.1902674!3d24.8714269!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb3310054c54b05%3A0x8513bbde76c79de6!2sBhopal%20Homes%20Society!5e0!3m2!1sen!2s!4v1714310400000!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="overlay" id="overlay"></div>
+    <div class="success-message" id="successMessage">
+        <i class="fas fa-check-circle"></i>
+        <h3>Message Sent Successfully!</h3>
+        <p>Thank you for contacting TechFlix. Our team will get back to you within 24 hours. For immediate assistance, please call us at <a href="tel:03182715442">0318 2715442</a>.</p>
+        <button class="close-btn" id="closeSuccess">Close</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-code footer-logo-icon"></i>
+                        TechFlix
+                    </div>
+                    <p class="footer-description">
+                        Professional digital solutions provider helping businesses maximize their potential in the digital world.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="#">Web Development</a></li>
+                            <li><a href="#">Mobile Applications</a></li>
+                            <li><a href="#">UI/UX Design</a></li>
+                            <li><a href="#">Digital Marketing</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Company</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="#">Our Process</a></li>
+                            <li><a href="./CaseStudies.html">Case Studies</a></li>
+                            <li><a href="./ContactUS.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Resources</h3>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Guides</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Webinars</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechFlix . All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
